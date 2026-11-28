@@ -147,3 +147,9 @@ Endpoints:
 - GET /api/v1/admin/requests — list pending requests, without passwords.
 - POST /api/v1/admin/requests/{id}/approve — create the Stalwart mailbox.
 - POST /api/v1/admin/requests/{id}/reject — reject the request and erase its encrypted password.
+
+---
+
+## Auteur et portfolio
+
+Ce projet est développé et maintenu par **[Esteban Bueno](https://est1.dev/)**. Retrouvez son parcours et ses autres projets techniques sur [est1.dev](https://est1.dev/).
